@@ -1,0 +1,89 @@
+body {
+    background-color: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+#main {
+    width: 344px;
+    background-color: black;
+    border-radius: 20px;
+    height: inherit;
+
+}
+
+#display {
+    width: 343;
+    height: 100px;
+    margin: 0px auto;
+    border-radius: 20px 20px 0 0;
+}
+
+input {
+    border-radius: 20px 20px 0 0;
+    border: none;
+    padding-right: 8px;
+    color: white;
+   text-align: right;
+    background-color: black;
+    width: 93%;
+    height: 95px;
+    font-size:38px ;
+}
+
+.btn {
+    font-size: 45px;
+    margin: 8px 4px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    background-color: rgba(76, 74, 74, 0.546);
+    color: white;
+}
+
+.btn:hover {
+    background-color: rgba(76, 74, 74, 0.798);
+}
+
+.btn:active {
+    background-color: rgba(76, 74, 74, 0.998);
+}
+
+.zero {
+    border-radius: 200px;
+    width: 152px;
+}
+
+.orangebg {
+    background-color: rgba(254, 177, 34, 0.814);
+}
+
+.orangebg:hover {
+    background-color: rgba(255, 166, 0, 0.915);
+}
+
+.orangebg:active {
+    background-color: rgba(255, 166, 0, 1);
+}
+
+.ligtgreygb {
+    background-color: rgba(211, 211, 211, 0.796);
+    color: black;
+}
+
+.ligtgreygb:hover {
+    background-color: rgba(211, 211, 211, 0.896);
+}
+
+.ligtgreygb:active {
+    background-color: rgba(211, 211, 211, 0.996);
+}
+
+hr {
+    width: 50%;
+    margin: 0 auto;
+    background-color: white;
+}
