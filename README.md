@@ -46,12 +46,7 @@ A modern calculator inspired by the iOS design, supporting basic arithmetic oper
 ---
 
 # 📷 Screenshot
-
-> Add your project screenshot here.
-
-```
-assets/calculator-preview.png
-```
+<img width="800" height="347" alt="calculator-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/759896f7-4d20-4730-b043-cf048deceb1c" />
 
 ---
 
